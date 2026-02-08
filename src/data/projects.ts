@@ -18,7 +18,7 @@ export const projects: Project[] = [
             "Engineered complex data migration solution with 100% data integrity"
         ],
         learnings: "Deep expertise in AWS serverless patterns, complex data migration strategies, and building enterprise-grade approval workflows.",
-        image: "/projects/fleet-risk.jpg",
+        image: "/projects/fleet-risk.svg",
         isNDA: true
     },
     {
@@ -38,7 +38,7 @@ export const projects: Project[] = [
             "Reduced API response times by ~40% using Redis caching layer"
         ],
         learnings: "Multi-tenant architecture patterns, Redis caching strategies, and maritime industry domain knowledge.",
-        image: "/projects/fleet-building.jpg",
+        image: "/projects/fleet-risk.svg",
         isNDA: true
     },
     {
@@ -58,7 +58,7 @@ export const projects: Project[] = [
             "Implemented version control system for seamless report tracking"
         ],
         learnings: "Enterprise reporting architecture, AWS Lambda for document processing, and building scalable notification systems.",
-        image: "/projects/fleet-reporting.jpg",
+        image: "/projects/fleet-risk.svg",
         isNDA: true
     },
     {
@@ -78,7 +78,7 @@ export const projects: Project[] = [
             "Integrated DynamoDB for logging and state management"
         ],
         learnings: "AWS Step Functions orchestration, chatbot architecture, and handling high-concurrency social platform integrations.",
-        image: "/projects/good-united.jpg",
+        image: "/projects/good-united.svg",
         link: "https://goodunited.io",
         isNDA: false
     },
@@ -99,7 +99,7 @@ export const projects: Project[] = [
             "Served 100,000+ monthly visits with high availability"
         ],
         learnings: "Government-scale application architecture, configuration-driven development patterns, and high-traffic optimization.",
-        image: "/projects/eservice.jpg",
+        image: "/projects/eservice.svg",
         link: "https://eservices.uk.gov.in",
         isNDA: false
     },
@@ -120,7 +120,7 @@ export const projects: Project[] = [
             "Integrated multiple third-party APIs for data aggregation"
         ],
         learnings: "Large-scale government project management, data visualization for infrastructure projects, and cross-department collaboration systems.",
-        image: "/projects/morth.jpg",
+        image: "/projects/toll.svg",
         isNDA: true
     },
     {
@@ -140,7 +140,7 @@ export const projects: Project[] = [
             "Enhanced decision-making for toll operations"
         ],
         learnings: "Financial dashboard development, real-time data visualization, and analytics-driven decision support systems.",
-        image: "/projects/toll.jpg",
+        image: "/projects/toll.svg",
         isNDA: true
     },
     {
@@ -159,7 +159,7 @@ export const projects: Project[] = [
             "Built mobile field application features in React Native"
         ],
         learnings: "Introduction to professional development workflows, React Native for cross-platform mobile development.",
-        image: "/projects/bocs.jpg",
+        image: "/projects/bocs.svg",
         isNDA: false
     }
 ];

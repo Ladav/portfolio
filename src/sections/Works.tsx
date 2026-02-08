@@ -71,31 +71,39 @@ export default function Works(): JSX.Element {
                                 {yearProjects.map((project, index) => (
                                     <motion.div
                                         key={project.id}
-                                        initial={{ opacity: 0, y: 30 }}
-                                        whileInView={{ opacity: 1, y: 0 }}
-                                        viewport={{ once: true }}
-                                        transition={{ duration: 0.5, delay: index * 0.1 }}
+                                        initial={{ opacity: 0, y: 50, scale: 0.95 }}
+                                        whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                                        viewport={{ once: true, margin: "-50px" }}
+                                        transition={{ duration: 0.5, delay: index * 0.1, ease: "easeOut" }}
                                         onClick={() => setSelectedProject(project)}
                                         className="project-card group"
                                     >
                                         {/* Card Header Image */}
                                         <div className="relative h-36 sm:h-40 lg:h-44 bg-gradient-to-br from-accent/20 via-accent/10 to-transparent overflow-hidden">
-                                            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-accent/30 via-transparent to-transparent opacity-50" />
-                                            <div className="absolute bottom-3 left-4 flex items-center gap-2">
+                                            {project.image ? (
+                                                <img
+                                                    src={project.image}
+                                                    alt={project.title}
+                                                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                                />
+                                            ) : (
+                                                <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-accent/30 via-transparent to-transparent opacity-50" />
+                                            )}
+                                            <div className="absolute bottom-3 left-4 flex items-center gap-2 z-10">
                                                 {project.isNDA && (
-                                                    <span className="px-2.5 py-1 rounded-full text-xs font-medium bg-yellow-500/20 text-yellow-400 border border-yellow-500/30">
+                                                    <span className="px-2.5 py-1 rounded-full text-xs font-medium bg-yellow-500/20 text-yellow-400 border border-yellow-500/30 backdrop-blur-md">
                                                         NDA
                                                     </span>
                                                 )}
                                                 {project.link && !project.isNDA && (
-                                                    <span className="px-2.5 py-1 rounded-full text-xs font-medium bg-green-500/20 text-green-400 border border-green-500/30 flex items-center gap-1">
+                                                    <span className="px-2.5 py-1 rounded-full text-xs font-medium bg-green-500/20 text-green-400 border border-green-500/30 flex items-center gap-1 backdrop-blur-md">
                                                         <ExternalLink size={10} />
                                                         Live
                                                     </span>
                                                 )}
                                             </div>
-                                            <div className="absolute top-3 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
-                                                <span className="text-xs text-white/50">Click to view details</span>
+                                            <div className="absolute top-3 right-4 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+                                                <span className="text-xs text-white/50 bg-black/50 px-2 py-1 rounded backdrop-blur-md">Click to details</span>
                                             </div>
                                         </div>
 

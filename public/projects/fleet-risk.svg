@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a1a"/>
+      <stop offset="100%" stop-color="#2d2d2d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#eb4a4c"/>
+      <stop offset="100%" stop-color="#ff8a8c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+  <!-- Grid -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  </pattern>
+  <rect width="800" height="600" fill="url(#grid)"/>
+
+  <!-- UI Mockup -->
+  <rect x="100" y="100" width="600" height="400" rx="10" fill="#1e1e1e" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+  <rect x="100" y="100" width="600" height="40" rx="10" fill="rgba(255,255,255,0.05)"/>
+  <circle cx="125" cy="120" r="5" fill="#eb4a4c"/>
+  <circle cx="145" cy="120" r="5" fill="#ffb03b"/>
+  <circle cx="165" cy="120" r="5" fill="#00d084"/>
+
+  <!-- Charts -->
+  <rect x="140" y="180" width="150" height="100" rx="4" fill="rgba(255,255,255,0.05)"/>
+  <path d="M 150 260 L 180 230 L 210 250 L 240 200 L 280 210" fill="none" stroke="url(#accent)" stroke-width="3"/>
+  
+  <rect x="310" y="180" width="350" height="280" rx="4" fill="rgba(255,255,255,0.05)"/>
+  <!-- Map-like dots -->
+  <circle cx="400" cy="300" r="4" fill="#eb4a4c" opacity="0.8"/>
+  <circle cx="450" cy="250" r="4" fill="#eb4a4c" opacity="0.6"/>
+  <circle cx="550" cy="350" r="4" fill="#eb4a4c" opacity="0.9"/>
+  <path d="M 400 300 L 450 250" stroke="#eb4a4c" stroke-width="1" stroke-dasharray="4" opacity="0.4"/>
+
+  <rect x="140" y="300" width="150" height="160" rx="4" fill="rgba(255,255,255,0.05)"/>
+  <rect x="160" y="330" width="110" height="10" rx="2" fill="rgba(255,255,255,0.1)"/>
+  <rect x="160" y="350" width="80" height="10" rx="2" fill="rgba(255,255,255,0.1)"/>
+  <rect x="160" y="370" width="100" height="10" rx="2" fill="rgba(255,255,255,0.1)"/>
+
+  <text x="400" y="550" font-family="sans-serif" font-size="20" fill="white" text-anchor="middle" opacity="0.5">Fleet Risk Assessment System</text>
+</svg>

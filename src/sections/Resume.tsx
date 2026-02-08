@@ -131,7 +131,7 @@ export default function Resume(): JSX.Element {
                         <motion.div
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
+                            viewport={{ once: true, margin: "-100px" }}
                             transition={{ duration: 0.6 }}
                         >
                             <h4 className="text-base sm:text-lg font-bold font-[Poppins] mb-5 flex items-center gap-2">
@@ -148,13 +148,13 @@ export default function Resume(): JSX.Element {
                                             key={exp.id}
                                             initial={{ opacity: 0, x: -20 }}
                                             whileInView={{ opacity: 1, x: 0 }}
-                                            viewport={{ once: true }}
-                                            transition={{ delay: index * 0.1 }}
+                                            viewport={{ once: true, margin: "-50px" }}
+                                            transition={{ delay: index * 0.1, duration: 0.5 }}
                                             className="relative"
                                         >
                                             <div className="timeline-node" style={{ top: '4px' }} />
 
-                                            <div className="glass rounded-xl p-4 lg:p-5">
+                                            <div className="glass rounded-xl p-4 lg:p-5 hover:border-accent/30 transition-colors duration-300">
                                                 <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
                                                     <h5 className="font-semibold text-sm lg:text-base text-white">{exp.title}</h5>
                                                     <span className="text-xs text-white/50 bg-white/5 px-2.5 py-1 rounded-full self-start whitespace-nowrap">
@@ -204,7 +204,7 @@ export default function Resume(): JSX.Element {
                         <motion.div
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
+                            viewport={{ once: true, margin: "-100px" }}
                             transition={{ duration: 0.6 }}
                         >
                             <h4 className="text-base sm:text-lg font-bold font-[Poppins] mb-5 flex items-center gap-2">
@@ -216,11 +216,11 @@ export default function Resume(): JSX.Element {
                                 {education.map((edu, index) => (
                                     <motion.div
                                         key={index}
-                                        initial={{ opacity: 0, y: 20 }}
-                                        whileInView={{ opacity: 1, y: 0 }}
+                                        initial={{ opacity: 0, y: 20, scale: 0.95 }}
+                                        whileInView={{ opacity: 1, y: 0, scale: 1 }}
                                         viewport={{ once: true }}
                                         transition={{ delay: index * 0.1 }}
-                                        className="glass rounded-xl p-4"
+                                        className="glass rounded-xl p-4 hover:border-accent/30 transition-colors duration-300"
                                     >
                                         <h5 className="font-semibold text-sm mb-1.5">{edu.degree}</h5>
                                         <p className="text-xs text-white/50 mb-2">{edu.institution}</p>
@@ -235,11 +235,11 @@ export default function Resume(): JSX.Element {
                     <div className="space-y-6">
                         {/* Skills Rating */}
                         <motion.div
-                            initial={{ opacity: 0, y: 30 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
+                            initial={{ opacity: 0, x: 20 }}
+                            whileInView={{ opacity: 1, x: 0 }}
+                            viewport={{ once: true, margin: "-100px" }}
                             transition={{ duration: 0.6 }}
-                            className="glass rounded-xl p-5"
+                            className="glass rounded-xl p-5 hover:border-accent/30 transition-colors duration-300"
                         >
                             <h4 className="text-base font-bold font-[Poppins] mb-4 flex items-center gap-2">
                                 <span className="w-2 h-2 rounded-full bg-accent" />
@@ -255,11 +255,11 @@ export default function Resume(): JSX.Element {
 
                         {/* Interests & Tools */}
                         <motion.div
-                            initial={{ opacity: 0, y: 30 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
+                            initial={{ opacity: 0, x: 20 }}
+                            whileInView={{ opacity: 1, x: 0 }}
+                            viewport={{ once: true, margin: "-100px" }}
                             transition={{ duration: 0.6, delay: 0.1 }}
-                            className="glass rounded-xl p-5"
+                            className="glass rounded-xl p-5 hover:border-accent/30 transition-colors duration-300"
                         >
                             <h4 className="text-base font-bold font-[Poppins] mb-4 flex items-center gap-2">
                                 <span className="w-2 h-2 rounded-full bg-accent" />
@@ -270,10 +270,10 @@ export default function Resume(): JSX.Element {
                                 {interests.map((interest, index) => (
                                     <motion.span
                                         key={interest}
-                                        initial={{ opacity: 0, scale: 0.8 }}
+                                        initial={{ opacity: 0, scale: 0 }}
                                         whileInView={{ opacity: 1, scale: 1 }}
                                         viewport={{ once: true }}
-                                        transition={{ delay: index * 0.05 }}
+                                        transition={{ delay: index * 0.03, type: "spring", stiffness: 300 }}
                                         className="skill-tag text-xs"
                                     >
                                         {interest}

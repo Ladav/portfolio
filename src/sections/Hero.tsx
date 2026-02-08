@@ -15,13 +15,43 @@ export default function Hero(): JSX.Element {
         return () => clearInterval(interval);
     }, []);
 
+    // Background animation variants
+    const blobVariants = {
+        animate: {
+            scale: [1, 1.2, 1],
+            x: [0, 30, -30, 0],
+            y: [0, -50, 50, 0],
+            transition: {
+                duration: 20,
+                repeat: Infinity,
+                ease: "easeInOut"
+            }
+        }
+    };
+
     return (
         <section id="home" className="section min-h-screen flex flex-col justify-center items-center relative overflow-hidden">
-            {/* Background blur blobs */}
-            <div className="blob blob-1" />
-            <div className="blob blob-2" />
+            {/* Background blur blobs with Framer Motion */}
+            <motion.div
+                variants={blobVariants}
+                animate="animate"
+                className="absolute top-[-10%] left-[-10%] w-96 h-96 bg-accent/30 rounded-full mix-blend-screen filter blur-[100px] opacity-40 z-0"
+            />
+            <motion.div
+                variants={blobVariants}
+                animate="animate"
+                transition={{ delay: 5, duration: 25, repeat: Infinity, ease: "easeInOut" }}
+                className="absolute bottom-[-10%] right-[-10%] w-[500px] h-[500px] bg-[#ff8a8c]/20 rounded-full mix-blend-screen filter blur-[120px] opacity-40 z-0"
+            />
+            <motion.div
+                variants={blobVariants}
+                animate="animate"
+                transition={{ delay: 10, duration: 22, repeat: Infinity, ease: "easeInOut" }}
+                className="absolute top-[40%] left-[30%] w-[300px] h-[300px] bg-accent/20 rounded-full mix-blend-screen filter blur-[80px] opacity-30 z-0"
+            />
 
-            <div className="w-full max-w-5xl mx-auto text-center relative z-10 px-4 sm:px-6 lg:px-8">
+
+            <div className="w-full max-w-5xl mx-auto text-center relative z-10 px-4 sm:px-6 lg:px-8 flex flex-col items-center">
                 {/* Name */}
                 <motion.div
                     initial={{ opacity: 0, y: 50 }}
@@ -76,7 +106,7 @@ export default function Hero(): JSX.Element {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, delay: 0.4 }}
-                    className="text-white/60 text-sm sm:text-base md:text-lg max-w-xl lg:max-w-2xl mx-auto mb-6 sm:mb-8 leading-relaxed px-4"
+                    className="text-white/60 text-sm sm:text-base md:text-lg max-w-xl lg:max-w-2xl mx-auto mb-6 sm:mb-8 leading-relaxed px-4 text-center"
                 >
                     Senior Software Engineer crafting scalable cloud-native applications
                     with <span className="text-white">5+ years</span> of experience building

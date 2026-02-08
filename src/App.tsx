@@ -8,6 +8,7 @@ import Hero from './sections/Hero';
 import Works from './sections/Works';
 import Resume from './sections/Resume';
 import Contact from './sections/Contact';
+import Cursor from './components/Cursor';
 
 interface MousePosition {
     x: number;
@@ -48,6 +49,9 @@ function App(): JSX.Element {
                 }}
                 transition={{ type: 'spring', damping: 30 }}
             />
+
+            {/* Custom Cursor */}
+            <Cursor />
 
             {/* Main Content */}
             <main className="relative z-10">

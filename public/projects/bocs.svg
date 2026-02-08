@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#1c1917"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fdba74"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+  <!-- Blueprint background -->
+  <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+    <path d="M 50 0 L 0 0 0 50" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  </pattern>
+  <rect width="800" height="600" fill="url(#grid)"/>
+
+  <!-- Construction Elements -->
+  <path d="M 100 500 L 100 200 L 300 200 L 300 500" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <path d="M 350 500 L 350 150 L 600 150 L 600 500" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  
+  <!-- Crane -->
+  <line x1="650" y1="500" x2="650" y2="100" stroke="url(#accent)" stroke-width="5"/>
+  <line x1="650" y1="100" x2="400" y2="100" stroke="url(#accent)" stroke-width="5"/>
+  <line x1="400" y1="100" x2="400" y2="200" stroke="url(#accent)" stroke-width="2"/>
+  <rect x="380" y="200" width="40" height="30" fill="url(#accent)"/>
+
+  <!-- Dashboard overlay -->
+  <rect x="50" y="50" width="200" height="120" rx="8" fill="rgba(30,30,30,0.9)" stroke="rgba(255,255,255,0.1)"/>
+  <circle cx="100" cy="110" r="30" fill="none" stroke="url(#accent)" stroke-width="4" stroke-dasharray="140" stroke-dashoffset="40"/>
+  <text x="100" y="115" font-family="sans-serif" font-size="12" fill="white" text-anchor="middle">75%</text>
+
+  <rect x="550" y="50" width="200" height="80" rx="8" fill="rgba(30,30,30,0.9)" stroke="rgba(255,255,255,0.1)"/>
+  
+  <text x="400" y="550" font-family="sans-serif" font-size="20" fill="white" text-anchor="middle" opacity="0.5">Construction Management</text>
+</svg>
